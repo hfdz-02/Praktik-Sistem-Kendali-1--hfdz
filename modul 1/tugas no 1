@@ -1,0 +1,47 @@
+>> % tugas 
+>> % soal no 1
+>> p1 = [1 5 3 10]
+
+p1 = 1×4
+     1     5     3     10
+
+>> p2 = [1 7 5 8 15]
+
+p2 = 1×5
+     1     7     5     8     15
+
+>> p3 = [1 15 10 6 3 9]
+
+p3 = 1×6
+     1     15     10     6     3     9
+
+>> % no 1 bagian a
+>> pvalue = polyval(p1,2)
+
+pvalue =
+
+    44
+
+>> pvalue = polyval(p2,2)
+
+pvalue =
+
+   123
+
+>> pvalue = polyval(p3,2)
+
+pvalue =
+
+   391
+
+>> n = conv(p1,p2,p3)
+Error using conv (line 20)
+SHAPE must be 'full', 'same', or 'valid'.
+ 
+>> pvalue = polyval(p3,3)
+
+pvalue =
+
+        1800
+
+>> 
